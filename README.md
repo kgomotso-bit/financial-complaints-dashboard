@@ -19,8 +19,7 @@ This project answers four core questions:
 ---
 
 ## Dashboard
-
-![Financial Consumer Complaints Dashboard](<img width="826" height="625" alt="dashboard" src="https://github.com/user-attachments/assets/cb0d8bda-aca6-4528-8057-28e1aef3ae3d" />)
+<img width="826" height="625" alt="dashboard" src="https://github.com/user-attachments/assets/02c9ba7e-0e81-48df-919a-034778c6104f" />
 
 ### Filters Available
 - **Year** — filter complaint data by year (2011–2016)
